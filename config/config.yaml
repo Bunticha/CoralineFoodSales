@@ -1,0 +1,6 @@
+data:
+  input_file: data/food_sales.xlsx
+
+database:
+  table_raw: food_sales
+  table_summary: cat_reg
